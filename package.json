@@ -1,19 +1,38 @@
 {
   "name": "@striderlabs/mcp-fidelity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Fidelity Investments — let AI agents view accounts, positions, and manage investments",
   "main": "dist/index.js",
-  "bin": { "striderlabs-mcp-fidelity": "dist/index.js" },
+  "bin": {
+    "striderlabs-mcp-fidelity": "dist/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "esbuild src/index.ts --bundle --platform=node --format=esm --packages=external --outfile=dist/index.js --banner:js='#!/usr/bin/env node'",
     "start": "node dist/index.js"
   },
-  "keywords": ["mcp", "fidelity", "investments", "brokerage", "401k", "ira", "trading", "ai-agent", "strider"],
+  "keywords": [
+    "mcp",
+    "fidelity",
+    "investments",
+    "brokerage",
+    "401k",
+    "ira",
+    "trading",
+    "ai-agent",
+    "strider"
+  ],
   "author": "Strider Labs <hello@striderlabs.ai>",
   "license": "MIT",
   "homepage": "https://striderlabs.ai",
-  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0", "patchright": "^1.58.2" },
-  "devDependencies": { "@types/node": "^20.11.0", "esbuild": "^0.20.0", "typescript": "^5.3.3" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "patchright": "^1.58.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.3.3"
+  },
   "mcpName": "io.striderlabs/fidelity"
 }
